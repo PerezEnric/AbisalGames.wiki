@@ -7,7 +7,7 @@ Welcome to the AbisalGames wiki!
 ##Students involved
 
 Management: Ivan Ropero Garcia
-Github account:
+Github account: https://github.com/RoperoIvan
 
 Code: Dídac Llop Serna
 Github account:
