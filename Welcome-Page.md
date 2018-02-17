@@ -16,7 +16,7 @@ Code: Dídac Llop Serna
 Github account:https://github.com/didaclis
 
 Art: Héctor Pons Barroso
-Github account:
+Github account: https://github.com/hectorpb32
 
 QA: Enric Pérez Rifà
 Github account: https://github.com/PerezEnric
