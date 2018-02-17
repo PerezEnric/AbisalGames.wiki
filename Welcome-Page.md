@@ -13,7 +13,7 @@ Code: Dídac Llop Serna
 Github account:
 
 Art: Héctor Pons Barroso
-Github account:
+Github account: https://github.com/hectorpb32
 
 QA: Enric Pérez Rifà
 Github account: https://github.com/PerezEnric
