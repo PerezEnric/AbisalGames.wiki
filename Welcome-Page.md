@@ -10,10 +10,10 @@ Management: Ivan Ropero Garcia
 Github account: https://github.com/RoperoIvan
 
 Code: Dídac Llop Serna
-Github account:
+Github account:https://github.com/didaclis
 
 Art: Héctor Pons Barroso
-Github account: https://github.com/hectorpb32
+Github account:
 
 QA: Enric Pérez Rifà
 Github account: https://github.com/PerezEnric
