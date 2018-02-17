@@ -2,6 +2,7 @@ Welcome to the AbisalGames wiki!
 
 #X-Multiply
 
+##Short Description of the game
 
 ![X-Multiply Screenshot](http://www.theisozone.com/images/screens/playstation-43150-31334417703.png)
 
