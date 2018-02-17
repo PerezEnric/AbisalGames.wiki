@@ -28,3 +28,7 @@ Github account: https://github.com/hectorpb32
 Enric Pérez Rifà
 
 Github account: https://github.com/PerezEnric
+
+## Gameplay
+
+[![IMAGE](https://www.satakore.com/satengine/screenshots/T-26/T-26110G_4,,Sega-Saturn-Screenshot-4-Image-Fight-and-XMultiply-Arcade-Gears-JPN.jpg)](https://www.youtube.com/watch?v=GcoOZxjrLdk)
