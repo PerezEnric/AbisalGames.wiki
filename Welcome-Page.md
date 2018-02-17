@@ -1,6 +1,7 @@
 Welcome to the AbisalGames wiki!
 
 #X-Multiply
+
 ![X-Multiply Screenshot](http://www.theisozone.com/images/screens/playstation-43150-31334417703.png)
 
 
