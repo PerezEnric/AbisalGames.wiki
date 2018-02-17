@@ -1,5 +1,4 @@
 Welcome to the AbisalGames wiki!
 
-# X-Multiply
 
-![X-Multiply Gameplay](https://www.youtube.com/watch?v=GcoOZxjrLdk)
+[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=VID)
