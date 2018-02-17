@@ -1,13 +1,13 @@
 Welcome to the AbisalGames wiki!
 
-#X-Multiply
+# X-Multiply
 
-##Short Description of the game
+## Short Description of the game
 
 ![X-Multiply Screenshot](http://www.theisozone.com/images/screens/playstation-43150-31334417703.png)
 
 
-##Students involved
+## Students involved
 
 Management: Ivan Ropero Garcia
 Github account: https://github.com/RoperoIvan
