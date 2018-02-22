@@ -32,7 +32,7 @@ Enric Pérez Rifà
 [Github account](https://github.com/PerezEnric)
 
 ## Team photo
-
+<img src="https://gm1.ggpht.com/86f_gypAPCGU4s2rBYZBsK5CqjvOkJfuuDINT4tgM8BAO47p4Jq8K83tdE1FMxzT1sHJ2i9mIKjraJa7xPlU7mvCyrwi_NoYU1X4qi9FxmCr6Ksv0yUVL_8WHj53HdePwzXTNdZWxQLrxCAe40z5eSr_9U9j9SfKX_W5JNBeyZO5RWP4TMKhECp0aPOBEmy8PxSoFSXyaFTApUlRpOPurdOHLKlnx9s2rM2-waFQTWkcTCsbAh1WKvTwqT1rEvTnM_qmO14GfzyJvfNwExF3LnxN7EnSV8bm3lzWDRcHa9F_qGMAN0E7iBTr4Savu-BU-eqTxZI0iWdF5tyIR8JZLc4nVmLk1cik9ytq3ApCPZ0fpv6zDhF2BPTTWirhP5ZDpAwtfwBquU5trGpkyFVl7HSnZ5lgZ0kUdKWLvWjLcqAXE-LYqMOGiOGP1Yxym6yYOl_QtHVX_u-ANlvXWFOnYVUZslPYJnHtmU09H9YYlfqoLldyw6EeVHvk_fCY73UzE0G7KZBOt7azjh8xCnWAuu0credfgpX7oFnXUxw9q3WUW0PBapzh_elzcThrlRDGR0lmtp4U1Br8C72ra8-rgkKCs-VbzoywpFP2yHOu7WeIykfpFnsVMCSNtF-W5W38T5wd_ydCqU4w1QpIhz7OivBOdek9uP4Yft5VxH74MoE0ZOIymmKJ5OjfXSQ=s0-l75-ft-l75-ft"/>
 ## Gameplay
 
 [![IMAGE](https://www.satakore.com/satengine/screenshots/T-26/T-26110G_4,,Sega-Saturn-Screenshot-4-Image-Fight-and-XMultiply-Arcade-Gears-JPN.jpg)](https://www.youtube.com/watch?v=GcoOZxjrLdk)
