@@ -32,7 +32,7 @@ Enric Pérez Rifà
 [Github account](https://github.com/PerezEnric)
 
 ## Team photo
-![Team Photo](https://imgur.com/a/m91cq)
+![Team Photo](https://i.imgur.com/g5eWiot.jpg)
 
 ## Gameplay
 
