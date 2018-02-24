@@ -1,6 +1,7 @@
 # General Analysis
-X-Multiply is an action, horror sci-fi game and side-scrolling shoot'em up although there are levels with vertical-scrolling paths, where you can control a ship that gains orbs when you collect power-ups to save a woman infected by the alien queen. 
-There are many games that have similarities to our project, such as _R-Type_, made by the same delevoper of our game, Irem; _Last Resort_, developed by SNK; and _Gradius_, developed by Konami. However, the mechanics of X-Multiply differ from all this games due to the fact that your ship has two tentacles that shoot at the same time that the ship does and in this way they help you to reach the goal.
+X-Multiply is an action, horror sci-fi game and side-scrolling shoot'em up although there are levels with vertical-scrolling paths. Here, you can control a ship that gains orbs when you collect power-ups to save a woman infected by the alien queen. 
+ 
+There are many games that have similarities to our project, such as _R-Type_, made by the same delevoper of our game, Irem; _Last Resort_, developed by SNK; and _Gradius_, developed by Konami. However, the mechanics of X-Multiply differ from all this games due to the fact that your ship has two tentacles that shoot at the same time that the ship does and in this way they help you to reach the goal. In addition, this game is so much darker than the others because the experience is that the ship is inside the body of a woman and it is "flying" through veins, arteries and organs.  
 
 R-Type's Screenshot:
 
