@@ -40,7 +40,7 @@ Enric Pérez Rifà
 
 ## Index
 
-* General Analysis
+* [General Analysis](https://github.com/PerezEnric/AbisalGames/wiki/General-Analysis)
 * Design
 * UI
 * Audio
