@@ -41,7 +41,7 @@ Enric Pérez Rifà
 ## Index
 
 * [General Analysis](https://github.com/PerezEnric/AbisalGames/wiki/General-Analysis)
-* Design
+* [Design](https://github.com/PerezEnric/AbisalGames/wiki/Design)
 * [User Interface](https://github.com/PerezEnric/AbisalGames/wiki/UI)
 * [Audio](https://github.com/PerezEnric/AbisalGames/wiki/Audio)
 * [Art](https://github.com/PerezEnric/AbisalGames/wiki/Art)
