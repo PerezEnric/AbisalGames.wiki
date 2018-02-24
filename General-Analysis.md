@@ -33,3 +33,8 @@ Although, Irem was a strong supporter of Sony's PlayStation Home.
 ### Date of release
 
 X-Multiply was released in September 1989 in Japan.  
+
+### Hardware
+
+The game was launched for the first PlayStation platform and Sega Saturn.
+
