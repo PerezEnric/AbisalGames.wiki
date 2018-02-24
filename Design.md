@@ -7,3 +7,4 @@
 ## Gameplay
 
 ### Controls
+[Home](https://github.com/PerezEnric/AbisalGames/wiki)
