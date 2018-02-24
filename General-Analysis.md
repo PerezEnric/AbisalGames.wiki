@@ -27,9 +27,10 @@ Fps:
 ## History of the game
 
 ### Developer
-The creator of this game was the Japanese developer and publisher company named IREM (Innovations in Recreational Electronic Media). It was founded in 1974 under the name IPM and years later it was changed to IREM Corporation. It was strong until the 1990s, when it couldn't sale as much as it did it before. The company began to fall apart and many employees left the it and form Nazca Corporation (Metal Slug franchise).
+The creator of this game was the Japanese developer and publisher company named IREM (Innovations in Recreational Electronic Media). It was founded in 1974 under the name IPM and years later it was changed to IREM Corporation. It was strong until the 1990s, when it couldn't sale as much as it did it before. The company began to fall apart and many employees left the it and form Nazca Corporation (Metal Slug franchise). Finally, in 1997, Eizo Nanao founded IREM Software Engineering Inc.
 
 In order to talk about the games the company made, they have one aspect that is different form other games made by other companies, they are extremely difficult.
+
 Although, Irem was a strong supporter of Sony's PlayStation Home.
 
 Some famous games produced by IREM are: Kung-Fu Master (1984), R-Type (1987)
