@@ -42,3 +42,4 @@ X-Multiply was released in September 1989 in Japan.
 
 The game was launched for the first PlayStation platform and Sega Saturn.
 
+[Home](https://github.com/PerezEnric/AbisalGames/wiki)
