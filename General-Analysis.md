@@ -1,5 +1,6 @@
+# General Analysis
 X-Multiply is an action, horror sci-fi game and side-scrolling shoot'em up although there are levels with vertical-scrolling paths, where you can control a ship that gains orbs when you collect power-ups to save a woman infected by the alien queen. 
-There are many games that have similarities to our project, such as "R-Type", made by the same delevoper of our game, Irem; "Last Resort", developed by SNK; and Gradius, developed by Konami.
+There are many games that have similarities to our project, such as _R-Type_, made by the same delevoper of our game, Irem; _Last Resort_, developed by SNK; and _Gradius_, developed by Konami.
 
 R-Type's Screenshot:
 
