@@ -44,4 +44,4 @@ Enric Pérez Rifà
 * Design
 * UI
 * Audio
-* Art
+* [Art](https://github.com/PerezEnric/AbisalGames/wiki/Art)
