@@ -1,2 +1,0 @@
-X-Multiply is side scrolling shoot'em up game, where you can control a ship that gains orbs when you collect power-ups. 
-There are many games that have similarities to our project, such as "R-Type" made by the same delevoper of our game, Irem; "Last Resort", developed by SNK.

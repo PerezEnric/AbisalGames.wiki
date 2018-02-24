@@ -1,0 +1,35 @@
+X-Multiply is an action, horror sci-fi game and side-scrolling shoot'em up although there are levels with vertical-scrolling paths, where you can control a ship that gains orbs when you collect power-ups to save a woman infected by the alien queen. 
+There are many games that have similarities to our project, such as "R-Type", made by the same delevoper of our game, Irem; "Last Resort", developed by SNK; and Gradius, developed by Konami.
+
+R-Type's Screenshot:
+
+![R-Type Screenshot](http://www.hg101.kontek.net/rtype/boss-rtype1.png)
+
+
+Last Resort's Screenshot:
+
+![Last Resort Screenshot](https://play-roms.com/sites/default/files/snaps/snk-neo-geo/lresort.png)
+
+
+Gradius' Screenshot:
+
+![Gradius](https://www.arcade-museum.com/images/118/118124212152.png)
+
+## Technical profile
+
+The hardware used for this game was CPU : V30 @ 8 MHz.
+
+Its original resolution was 384 pixels x 352 pixels.
+
+Fps: 
+
+## History of the game
+
+### Developer
+The creator of this game was the Japanese developer and publisher company named IREM (Innovations in Recreational Electronic Media). It was founded in 1974 under the name IPM and years later it was changed to IREM Corporation. It was strong until the 1990s, when it couldn't sale as much as it did it before. The company began to fall apart and many employees left the it and form Nazca Corporation (Metal Slug franchise).
+
+Although, Irem was a strong supporter of Sony's PlayStation Home.
+
+### Date of release
+
+X-Multiply was released in September 1989 in Japan.  
