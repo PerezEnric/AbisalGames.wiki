@@ -7,7 +7,7 @@ As you progress through the game, each time the levels contain elements that are
 The colors change according to the levels, but a reddish brown color is always present in all the stages.
 We havent found any information about the concept art from the X-Multiply game, but we have found some realted images.
 
- [X-Multiply front cover](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
+ ![X-Multiply front cover](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
 
 
 ## Sprites
