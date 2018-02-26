@@ -5,6 +5,9 @@ In the eighties the movies about aliens were very famous. They already mentioned
 
 As you progress through the game, each time the levels contain elements that are more artificial or out of place than what a body might look like. As a kind of crystals, metallic bars, among others. The organic aspect that it had in the early stages, begins to fade to become something totally strange.
 The colors change according to the levels, but a reddish brown color is always present in all the stages.
+We havent found any information about the concept art from the X-Multiply game, but we have found some realted images.
+
+ [X-Multiply front cover](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
 
 
 ## Sprites
