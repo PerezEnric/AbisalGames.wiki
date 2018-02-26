@@ -9,7 +9,7 @@ We havent found any information about the concept art from the X-Multiply game, 
 
 ![X-Multiply front cover](https://flyers.arcade-museum.com/flyers_video/irem/12424801.jpg)
 
- ![X-Multiply back cover](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
+ 
 
 
 ## Sprites
