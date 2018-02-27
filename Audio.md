@@ -1,6 +1,6 @@
 # Audio
 
-To extract all the audio we have used the program M1 and M1Bridge that allows you to extract all the audio of the game from the emulator MAME. Recording every sound with the program going from track to track.
+To extract all the audio we have used the program M1 and M1Bridge that allow to extract all audio of the game from the emulator MAME. Recording every sound with the program going from track to track.
 
 ## Music
 
@@ -48,5 +48,4 @@ In the following link you can find the folder with all the FX, in wav format.
 
 [Link here](https://github.com/PerezEnric/AbisalGames/tree/master/Audio/FX)
 
-## Links
 [Home](https://github.com/PerezEnric/AbisalGames/wiki)
