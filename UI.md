@@ -12,7 +12,7 @@ In the central part of the bar you can see the maximum score that has been reach
 
 On the right side of the bar are the same elements as on the left side, the number of lives and the score. In this case it is about the life and score of the second player.
 
-![BD](https://imgur.com/a/JztHo)
+![BD](https://i.imgur.com/tmWmEst.jpg)
 
 At the end of each level of the game this screen appears with the corresponding name of the stage that has been completed.
 
