@@ -5,10 +5,16 @@
 ## HUD Analysis
 The HUD in this game is composed of a simple gray bar located at the bottom of the screen.
 
+![B](https://i.imgur.com/ZdlZy7W.jpg)
+
 On the left side of the bar you can see two elements, one on top of the other.
 The lowest is the single-player scoring bar. The one above represents the number of lives that the player has left.
 
+![BI](https://i.imgur.com/1gWELO3.jpg)
+
 In the central part of the bar you can see the maximum score that has been reached in the game. Once the player's score exceeds the score found in this bar, the numbers will increase until the player dies or finishes the game.
+
+![BC](https://i.imgur.com/GsXlgXF.jpg)
 
 On the right side of the bar are the same elements as on the left side, the number of lives and the score. In this case it is about the life and score of the second player.
 
