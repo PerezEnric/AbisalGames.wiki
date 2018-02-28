@@ -17,7 +17,8 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 ### Controls
 
-In the arcade version, the controls are simple. You have a button, with which you shoot and  a joystick with four directions to move your spaceship. If you move the joystick to the left the tentacles will move to the right and if you move the joystick the right the tentacles will move to the left.
+In the arcade version, the controls are simple. You have a button, with which you shoot and  a joystick with four directions to move your spaceship. If you move the joystick to the left the tentacles will move to the right and if you move the joystick the right the tentacles will move to the left. You can choose to press the shoot button indefinitely or you can press it and release it to shoot a little bit more faster.
+
 
 In the pc version with the emulator the controls are different.
 The number 1 is your Start Button.
