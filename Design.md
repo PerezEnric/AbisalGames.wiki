@@ -18,4 +18,6 @@ The developer of this game, IREM, is known to make its games more difficult than
 ### Controls
 
 
+![CONTROL](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
+
 [Home](https://github.com/PerezEnric/AbisalGames/wiki)
