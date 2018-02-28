@@ -17,6 +17,15 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 ### Controls
 
+In the arcade version, the controls are simple. You have a button, with which you shoot and  a joystick with four directions to move your spaceship. If you move the joystick to the left the tentacles will move to the right and if you move the joystick the right the tentacles will move to the left.
+
+In the pc version with the emulator the controls are different.
+The number 1 is your Start Button.
+You use the number 5 to insert credits to play the game.
+With the spacebar you shoot with your ship.
+And with the arrows you move the spaceship.
+
+
 
 ![CONTROL](https://flyers.arcade-museum.com/flyers_video/irem/12424802.jpg)
 
