@@ -1,6 +1,45 @@
 # User Interface
 
 ## Workflow of menus
+When you begin to play the game if you don't insert a coin the title of the game will appear along with an animation. 
+
+![TITLE](http://www.theisozone.com/images/screens/playstation-43150-41334417703.png)
+
+If you last a major time, a video will pop up on the screen with gameplay. 
+
+![GAMEPLAY](https://hg101.kontek.net/xmultiply/xmultiply-3.png)
+
+Once you have inserted a coin with the number 5 of the keyboard, you have the option to insert more coins you can choose the option to play two. Then when you click the number 1 the game will start.
+
+![COIN](https://i.imgur.com/jgKsobq.png)
+
+When you die and you lose all you lives it appears a screen with a title who asks you to insert a coin to continue. If you don't insert a coin, the game will restart at the title screen. 
+
+![INSERT2](https://i.imgur.com/AuuacyO.png)
+
+If you succeed and you pass a stage, a screen will appear with a text that says that you have passed that stage along with the bonus points for having passed that stage.
+
+![POINTS](https://i.imgur.com/6hzQxbh.png)
+
+Once you complete the game the credits stage will appear along with a text that say: “You are brave! You are great! You detected where I was, you found out my soft spot, and risked your life in this battle. Are you however its victor? I have intelligence. I have power. Do you know who I am? I shall plague you forever.”
+
+![FINAL](http://www.vgmuseum.com/end/arcade/e/xmul-6.png)
+
+Then it begins t show all the bosses with their respective names.
+
+![BOSSES](http://www.vgmuseum.com/end/arcade/e/xmul-9.png)
+
+When all the bosses have been showed appears the last stage clear and a "The End".
+
+![END](http://www.vgmuseum.com/end/arcade/e/xmul-19.png)
+
+If you have only completed one time the game, this will show up.
+
+![ROUND1](http://www.vgmuseum.com/end/arcade/e/xmul-17.png)
+
+And finally it appears the Highscore board with the highest scores along with the names of the players.
+
+![HIGHSCORE](http://www.vgmuseum.com/end/arcade/e/xmul-20.png)
 
 ## HUD Analysis
 The HUD in this game is composed of a simple gray bar located at the bottom of the screen.
