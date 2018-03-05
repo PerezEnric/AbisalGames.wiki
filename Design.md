@@ -26,11 +26,43 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 |Image|Enemies/Bosses|Description|Points|Level|
 | --- | --- | --- | --- | --- |
-| ![]() | --- | --- | --- | --- |
-| ![]() | --- | --- | --- | --- |
-| ![]() | --- | --- | --- | --- |
-| ![]() | --- | --- | --- | --- |
-| ![]() | --- | --- | --- | --- |
+| ![1](https://i.imgur.com/l6j8g1n.png) | Enemy | --- | --- | --- |
+| ![2](https://i.imgur.com/gDuV547.png) | Enemy | --- | --- | --- |
+| ![3](https://i.imgur.com/wJm3kXA.png) | Enemy | --- | --- | --- |
+| ![4](https://i.imgur.com/2txRNyG.png) | Enemy | --- | --- | --- |
+| ![5](https://i.imgur.com/wDqZ7r4.png) | Enemy | --- | --- | --- |
+| ![6](https://i.imgur.com/lOBWO2V.png) | Enemy | --- | --- | --- |
+| ![7](https://i.imgur.com/4gea24e.png) | Enemy | --- | --- | --- |
+| ![8](https://i.imgur.com/2QllXhI.png) | Enemy | --- | --- | --- |
+| ![9](https://i.imgur.com/UesQoRK.png) | Enemy | --- | --- | --- |
+| ![10](https://i.imgur.com/BR6IvgY.png) | Enemy | --- | --- | --- |
+| ![11](https://i.imgur.com/rBZFA5K.png) | Enemy | --- | --- | --- |
+| ![12](https://i.imgur.com/GQ5iglS.png) | Enemy | --- | --- | --- |
+| ![13](https://i.imgur.com/d88FgrE.png) | Enemy | --- | --- | --- |
+| ![14](https://i.imgur.com/s0i0MWG.png) | Enemy | --- | --- | --- |
+| ![15](https://i.imgur.com/YASajvI.png) | Enemy | --- | --- | --- |
+| ![16](https://i.imgur.com/WZb4UHC.png) | Enemy | --- | --- | --- |
+| ![17](https://i.imgur.com/hVBrxU2.png) | Enemy | --- | --- | --- |
+| ![18](https://i.imgur.com/fIkaozC.png) | Enemy | --- | --- | --- |
+| ![19](https://i.imgur.com/JukmZWt.png) | Enemy | --- | --- | --- |
+| ![20](https://i.imgur.com/JRByyJO.png) | Enemy | --- | --- | --- |
+| ![21](https://i.imgur.com/0Bi7ebo.png) | Enemy | --- | --- | --- |
+| ![22](https://i.imgur.com/rwmGQ3J.png) | Enemy | --- | --- | --- |
+| ![23](https://i.imgur.com/YZpag3R.png) | Enemy | --- | --- | --- |
+| ![24](https://i.imgur.com/BPeaTmj.png) | Enemy | --- | --- | --- |
+| ![25](https://i.imgur.com/XZwEpOi.png) | Enemy | --- | --- | --- |
+| ![26](https://i.imgur.com/B5XdWUi.png) | Enemy | --- | --- | --- |
+| ![27](https://i.imgur.com/CWMkbl6.png) | Enemy | --- | --- | --- |
+| ![28](https://i.imgur.com/LhFSEcs.png) | Enemy | --- | --- | --- |
+| ![29](https://i.imgur.com/thfy0U4.png) | Enemy | --- | --- | --- |
+| ![30](https://i.imgur.com/QTBAqmr.png) | Enemy | --- | --- | --- |
+| ![31](https://i.imgur.com/zzdwz1V.png) | Boss | --- | --- | --- |
+| ![32](https://i.imgur.com/XdK9Onu.png) | Boss | --- | --- | --- |
+| ![33](https://i.imgur.com/Xrw7jtz.png) | Boss | --- | --- | --- |
+| ![34](https://i.imgur.com/1HK4pDc.png) | Boss | --- | --- | --- |
+| ![35](https://i.imgur.com/sczaKsy.png) | Boss | --- | --- | --- |
+| ![36](https://i.imgur.com/hOJHRiE.png) | Boss | --- | --- | --- |
+| ![37](https://i.imgur.com/IbKpiHZ.png) | Boss | --- | --- | --- |
 
 ## Gameplay
 
