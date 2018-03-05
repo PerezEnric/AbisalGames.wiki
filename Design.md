@@ -12,7 +12,11 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 |Image|Item/Power-up|Description|Points|
 | --- | --- | --- | --- |
-|![item1](https://i.imgur.com/zUK1apl.png)|Power-Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways| - |
+|![item1](https://i.imgur.com/zUK1apl.png)|Power-Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways.| - |
+| --- | --- | --- | --- |
+|![item2](https://i.imgur.com/ueOMTAH.png)| Power-Up| This power-up gives you missiles that track the position of the enemies and trace them. | - |
+| --- | --- | --- | --- |
+
 
 ### Enemies/Bosses
 
