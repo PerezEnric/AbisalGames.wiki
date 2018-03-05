@@ -51,6 +51,7 @@ The developer of this game, IREM, is known to make its games more difficult than
 | ![22](https://i.imgur.com/rwmGQ3J.png) | Other | You can't pass shooting this elements. You will have to explode the bubbles that are on the edges. | 0 | 5 |
 | ![23](https://i.imgur.com/YZpag3R.png) | Enemy | This enemy will fly to the top going left and right. | 200 | 6 |
 | ![24](https://i.imgur.com/BPeaTmj.png) | Enemy | This enemy will spawn balls that will explode with a little enemy inside that will fly in a straight line. | 100 (each ball you explode) | 6 |
+| ![pls](https://i.imgur.com/6mquBCw.png) | Enemy | This enemy will pop up from the bubble and it will attack you flying towards you. | 200 | 6 |
 | ![25](https://i.imgur.com/XZwEpOi.png) | Enemy | This enemy will pop up and then hide. It will shoot four bursts of balls. | 800 | 6 |
 | ![26](https://i.imgur.com/B5XdWUi.png) | Enemy | You can't kill this enemy. It will move its tentacle up and down. | 0 | 6 |
 | ![27](https://i.imgur.com/CWMkbl6.png) | Enemy | This enemy will pop up when you are fighting the boss. It moves around. | 2000 | 6 |
