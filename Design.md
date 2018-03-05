@@ -11,7 +11,7 @@ The developer of this game, IREM, is known to make its games more difficult than
 ### Items/Power-ups
 
 |Image|Item/Power-up|Description|Points|
-|::|:---------:|:---------:|:---------:|
+|-----|-------------|-----------|------|
 
 ## Gameplay
 
