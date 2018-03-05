@@ -1,7 +1,7 @@
 # Design
 
 ## Narrative Structure
-The story of X-Multiply talks about a world where citizens are infected by aliens like a virus. Unfortunately, a woman is infected by the aline queen and a space fighter is going to be reduced as small as a cell. In this way, he can "fly" through her body to arrive to her uterus and kill the alien so it will not be able to birth.
+The story of X-Multiply talks about a world where citizens are infected by aliens like a virus. Unfortunately, a woman is infected by the alien queen and a space fighter is going to be reduced as small as a cell. In this way, he can "fly" through her body to arrive to her uterus and kill the alien so it will not be able to birth.
 
 ## Analysis of each level
 
