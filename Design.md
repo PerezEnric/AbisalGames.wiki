@@ -15,6 +15,9 @@ The developer of this game, IREM, is known to make its games more difficult than
 |![item1](https://i.imgur.com/zUK1apl.png)|Power-Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways.| - |
 |![item2](https://i.imgur.com/ueOMTAH.png)| Power-Up| This power-up gives you missiles that track the position of the enemies and trace them. | - |
 | ![item3](https://i.imgur.com/YCxOENK.png) | Power-Up | This power-up gives you lasers that attack the enemies that you have ahead. | - |
+| ![item4](https://i.imgur.com/5QJnVZ2.png) | Item | This item gives you bombs when you shoot. This bombs will fall to the ground. | - |
+| ![item5](https://i.imgur.com/5kzoV6x.png) | Item | This item speed down the spaceship | - |
+| ![item6](https://i.imgur.com/SeLNv0J.png) | Item | This item allows you to go faster with your spaceship | - |
 
 
 ### Enemies/Bosses
