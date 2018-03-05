@@ -18,11 +18,15 @@ The developer of this game, IREM, is known to make its games more difficult than
 | ![item4](https://i.imgur.com/5QJnVZ2.png) | Item | This item gives you bombs when you shoot. This bombs will fall to the ground. | - |
 | ![item5](https://i.imgur.com/5kzoV6x.png) | Item | This item speed down the spaceship | - |
 | ![item6](https://i.imgur.com/SeLNv0J.png) | Item | This item allows you to go faster with your spaceship | - |
-
+| ![item7](https://i.imgur.com/s9qAMgW.png) | Item | This item gives you the tentacles attached at the spaceship | - |
+| ![item8](https://i.imgur.com/qTboz0r.png) | Item | This item gives you a type of shoot that consist in blue shooting waves | - |
+| ![item9](https://i.imgur.com/gyVivMc.png) | Item | This item gives you an extra life | - |
 
 ### Enemies/Bosses
 
-
+|Image|Enemies/Bosses|Description|Points|Level|
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 
 ## Gameplay
 
