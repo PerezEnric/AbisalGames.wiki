@@ -56,13 +56,13 @@ The developer of this game, IREM, is known to make its games more difficult than
 | ![28](https://i.imgur.com/LhFSEcs.png) | Enemy | --- | --- | --- |
 | ![29](https://i.imgur.com/thfy0U4.png) | Enemy | --- | --- | --- |
 | ![30](https://i.imgur.com/QTBAqmr.png) | Enemy | --- | --- | --- |
-| ![31](https://i.imgur.com/zzdwz1V.png) | Boss | --- | --- | --- |
-| ![32](https://i.imgur.com/XdK9Onu.png) | Boss | --- | --- | --- |
-| ![33](https://i.imgur.com/Xrw7jtz.png) | Boss | --- | --- | --- |
-| ![34](https://i.imgur.com/1HK4pDc.png) | Boss | --- | --- | --- |
-| ![35](https://i.imgur.com/sczaKsy.png) | Boss | --- | --- | --- |
-| ![36](https://i.imgur.com/hOJHRiE.png) | Boss | --- | --- | --- |
-| ![37](https://i.imgur.com/IbKpiHZ.png) | Boss | --- | --- | --- |
+| ![31](https://i.imgur.com/zzdwz1V.png) | Boss | The first boss of the game. This boss will shoot bubbles that will explode in other small bubbles that will move in all directions | --- | 1 |
+| ![32](https://i.imgur.com/XdK9Onu.png) | Boss | --- | --- | 2 |
+| ![33](https://i.imgur.com/Xrw7jtz.png) | Boss | --- | --- | 3 |
+| ![34](https://i.imgur.com/1HK4pDc.png) | Boss | --- | --- | 4 |
+| ![35](https://i.imgur.com/sczaKsy.png) | Boss | --- | --- | 5 |
+| ![36](https://i.imgur.com/hOJHRiE.png) | Boss | --- | --- | 6 |
+| ![37](https://i.imgur.com/IbKpiHZ.png) | Boss | --- | --- | 7 |
 
 ## Gameplay
 
