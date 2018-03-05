@@ -24,6 +24,7 @@ The hardware used for this game was
 * CPU : V30 @ 8 MHz, Z80 3.579545 MHz.
 * Sound: speakers, IREM M72 Audio Custom, YM2151 3.579545 MHz, 8-bit R-2R DAC
 * Video: 384 pixels x 256 pixels
+* Original resolution: 384 x 256 pixels
 
 Fps: 
 
