@@ -17,6 +17,11 @@ Gradius' Screenshot:
 
 ![Gradius](https://www.arcade-museum.com/images/118/118124212152.png)
 
+## Market positioning
+
+The differential fact of this game against the other games that existed at that time, is the novel mechanics of the tentacles of the ship. With them you can both attack and defend yourself.
+Also its great difficulty is one of the strong points of the game. There are moments in the game when the difficulty increases in an excessive way. This fact may attract more hardcore players.
+
 ## Technical profile
 
 The hardware used for this game was 
