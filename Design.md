@@ -27,7 +27,7 @@ The developer of this game, IREM, is known to make its games more difficult than
 |Image|Enemies/Bosses|Description|Points|Level|
 | --- | --- | --- | --- | --- |
 | ![1](https://i.imgur.com/l6j8g1n.png) | Enemy | This enemy always attack in group. They move making circles and attack you directly. | 100 | 1 - 6 |
-| ![2](https://i.imgur.com/gDuV547.png) | Enemy | This is a neutral enemy because it doesnt want to attack you because only carries the items and power-ups. | 1000 | All the levels. |
+| ![2](https://i.imgur.com/gDuV547.png) | Enemy | This is a neutral enemy because it doesn't want to attack you because only carries the items and power-ups. | 1000 | All the levels. |
 | ![3](https://i.imgur.com/wJm3kXA.png) | Enemy | This enemy doesnt move, it can be at the bottom of the stage and at the top. It shoot blue balls. | 600 | 1 |
 | ![4](https://i.imgur.com/2txRNyG.png) | Enemy | This enemy flies across the stage with a little bit more speed than the other monsters. It shakes up and down a little bit. | 400 | 1-3 - 6 |
 | ![5](https://i.imgur.com/wDqZ7r4.png) | Enemy | This enemy is always in the ground. It can shoot blue balls and it has a medium speed. | 5000 | 1 |
