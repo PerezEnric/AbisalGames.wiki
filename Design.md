@@ -27,7 +27,9 @@ The developer of this game, IREM, is known to make its games more difficult than
 |Image|Enemies/Bosses|Description|Points|Level|
 | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | --- |
-
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 ## Gameplay
 
 ### Controls
