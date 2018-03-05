@@ -62,7 +62,7 @@ The developer of this game, IREM, is known to make its games more difficult than
 | ![34](https://i.imgur.com/1HK4pDc.png) | Boss | This boss will shoot you three big bullets and at the same time it will shoot you with a turret. Sometimes the bullets will increase in number, also it will use its head to attack you. You will destroy it shooting to its body. Its name is Ghoums. | 1000 | 4 |
 | ![35](https://i.imgur.com/sczaKsy.png) | Boss | This boss will shoot at you six monsters and a big spit. It will change its position from one part of the right site of the stage to the left site of the stage. Its name is Hidra | 534200| 5 |
 | ![36](https://i.imgur.com/hOJHRiE.png) | Boss | This boss shoots a red ball that desappears when it touchs the walls and another electric ball that bounces across the stage. Also it will invoke little red monsters. Its name is Darya. | 133400 | 6 |
-| ![37](https://i.imgur.com/IbKpiHZ.png) | Boss | This is the final boss. | --- | 7 |
+| ![37](https://i.imgur.com/IbKpiHZ.png) | Boss | This is the final boss. It will shoot three balls and once it has charged the energy it will shoot a laser to your direction. Once you kill it you will have to kill as well its larvae. They move up and down and when they are at the top they will change de position to the other. Meanwhile they will shoot both sides. The name of the final boss is Bykhee. | 900000 | 7 |
 
 ## Gameplay
 
