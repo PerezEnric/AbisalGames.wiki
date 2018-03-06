@@ -10,16 +10,16 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 ### Items/Power-ups
 
-|Image|Item/Power-up|Description|Points|
+|Image|Item/Power up|Description|Points|
 | --- | --- | --- | --- |
-|![item1](https://i.imgur.com/zUK1apl.png)|Power-Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways.| 1000 |
-|![item2](https://i.imgur.com/ueOMTAH.png)| Power-Up| This power-up gives you missiles that track the position of the enemies and trace them. | 1000 |
-| ![item3](https://i.imgur.com/YCxOENK.png) | Power-Up | This power-up gives you lasers that attack the enemies that you have ahead. | 1000 |
+|![item1](https://i.imgur.com/zUK1apl.png)|Power Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways.| 1000 |
+|![item2](https://i.imgur.com/ueOMTAH.png)| Power Up| This power-up gives you missiles that track the position of the enemies and trace them. | 1000 |
+| ![item3](https://i.imgur.com/YCxOENK.png) | Power Up | This power-up gives you lasers that attack the enemies that you have ahead. | 1000 |
+| ![item7](https://i.imgur.com/s9qAMgW.png) | Power Up | This item gives you the tentacles attached at the spaceship | 1000 |
+| ![item8](https://i.imgur.com/qTboz0r.png) | Power Up | This item gives you a type of shoot that consist in blue shooting waves | 1000 |
 | ![item4](https://i.imgur.com/5QJnVZ2.png) | Item | This item gives you bombs when you shoot. This bombs will fall to the ground. | 1000 |
 | ![item5](https://i.imgur.com/5kzoV6x.png) | Item | This item speed down the spaceship | 1000 |
 | ![item6](https://i.imgur.com/SeLNv0J.png) | Item | This item allows you to go faster with your spaceship | 1000 |
-| ![item7](https://i.imgur.com/s9qAMgW.png) | Item | This item gives you the tentacles attached at the spaceship | 1000 |
-| ![item8](https://i.imgur.com/qTboz0r.png) | Item | This item gives you a type of shoot that consist in blue shooting waves | 1000 |
 | ![item9](https://i.imgur.com/gyVivMc.png) | Item | This item gives you an extra life | 1000 |
 
 ### Enemies/Bosses
