@@ -70,7 +70,7 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 There are two main mechanics in this game, the first one is the player has to shoot and dodge the enemies. The second one is the use of the tentacles to attack the enemies with them and to defend yourself from them. The game has power ups that help the player. They can give you more speed, extra lives, different types of shooting, and other. If the player picks a different type of shoot when he/she has already one, the type will change.  
 
- If you kill an enemy this will give you some points that will be added to your score bar. You do not have to kill all the enemies to pass the stage, but if you do it, you will achieve a better score. 
+ If you kill an enemy this will give you some points, that will be added to your score bar. You do not have to kill all the enemies to pass the stage, but if you do it, you will achieve a better score. 
 
 At the end of each level there is a boss, each stage has a different one with its own special attacks. In this case if you do not kill the boss you cannot pass that stage. Your guns may vary depending on the power up or item you take. These mechanics gives the player freedom to play the way he/she likes. The objective of the game is to achieve the maximum score possible. To complete the game, you have to defeat the seven bosses two times. At the end of the game the player has the opportunity to write his/her nickname at the highscore table.
 
