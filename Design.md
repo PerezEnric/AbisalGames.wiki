@@ -12,37 +12,37 @@ The developer of this game, IREM, is known to make its games more difficult than
 
 |Image|Item/Power up|Description|Points|Hitpoints|
 | --- | --- | --- | --- | --- |
-|![item1](https://i.imgur.com/zUK1apl.png)|Power Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways.| 1000 |---|
-|![item2](https://i.imgur.com/ueOMTAH.png)| Power Up| This power-up gives you missiles that track the position of the enemies and trace them. | 1000 | --- |
-| ![item3](https://i.imgur.com/YCxOENK.png) | Power Up | This power-up gives you lasers that attack the enemies that you have ahead. | 1000 | --- |
-| ![item7](https://i.imgur.com/s9qAMgW.png) | Power Up | This item gives you the tentacles attached at the spaceship | 1000 | --- |
-| ![item8](https://i.imgur.com/qTboz0r.png) | Power Up | This item gives you a type of shoot that consist in blue shooting waves | 1000 | --- |
-| ![item4](https://i.imgur.com/5QJnVZ2.png) | Item | This item gives you bombs when you shoot. This bombs will fall to the ground. | 1000 | --- |
-| ![item5](https://i.imgur.com/5kzoV6x.png) | Item | This item speed down the spaceship | 1000 | --- |
-| ![item6](https://i.imgur.com/SeLNv0J.png) | Item | This item allows you to go faster with your spaceship | 1000 | --- |
-| ![item9](https://i.imgur.com/gyVivMc.png) | Item | This item gives you an extra life | 1000 | --- |
+|![item1](https://i.imgur.com/zUK1apl.png)|Power Up|This power-up gives you the opportunity to shoot shadow shots in 16 different ways.| 1000 | 1 |
+|![item2](https://i.imgur.com/ueOMTAH.png)| Power Up| This power-up gives you missiles that track the position of the enemies and trace them. | 1000 | 1 |
+| ![item3](https://i.imgur.com/YCxOENK.png) | Power Up | This power-up gives you lasers that attack the enemies that you have ahead. | 1000 | 1 |
+| ![item7](https://i.imgur.com/s9qAMgW.png) | Power Up | This item gives you the tentacles attached at the spaceship | 1000 | 1 |
+| ![item8](https://i.imgur.com/qTboz0r.png) | Power Up | This item gives you a type of shoot that consist in blue shooting waves | 1000 | 1 |
+| ![item4](https://i.imgur.com/5QJnVZ2.png) | Item | This item gives you bombs when you shoot. This bombs will fall to the ground. | 1000 | 1 |
+| ![item5](https://i.imgur.com/5kzoV6x.png) | Item | This item speed down the spaceship | 1000 | 1 |
+| ![item6](https://i.imgur.com/SeLNv0J.png) | Item | This item allows you to go faster with your spaceship | 1000 | 1 |
+| ![item9](https://i.imgur.com/gyVivMc.png) | Item | This item gives you an extra life | 1000 | 1 |
 
 ### Enemies/Bosses
 
 |Image|Enemies/Bosses|Description|Points|Level|Hitpoints|
 | --- | --- | --- | --- | --- | --- |
-| ![1](https://i.imgur.com/l6j8g1n.png) | Enemy | This enemy always attack in group. They move making circles and attack you directly. | 100 | 1 - 6 | --- |
-| ![2](https://i.imgur.com/gDuV547.png) | Enemy | This is a neutral enemy because it doesn't want to attack you because only carries the items and power-ups. | 1000 | All the levels. | --- |
-| ![3](https://i.imgur.com/wJm3kXA.png) | Enemy | This enemy doesnt move, it can be at the bottom of the stage and at the top. It shoot blue balls. | 600 | 1 | --- |
-| ![4](https://i.imgur.com/2txRNyG.png) | Enemy | This enemy flies across the stage with a little bit more speed than the other monsters. It shakes up and down a little bit. | 400 | 1-3 - 6 | --- |
-| ![5](https://i.imgur.com/wDqZ7r4.png) | Enemy | This enemy is always in the ground. It can shoot blue balls and it has a medium speed. | 5000 | 1 | --- |
-| ![6](https://i.imgur.com/lOBWO2V.png) | Enemy |This enemy jumps up and down to hit you. | 400 | 1-3-4 | --- |
-| ![7](https://i.imgur.com/4gea24e.png) | Enemy | This always appear in group and they can't move. They can be both up and down. And they can shoot at you. Their resistance is more than the usual. | 8000 | 1 | --- |
-| ![8](https://i.imgur.com/2QllXhI.png) | Enemy | It fly across the stage in a straight line. | 200 | 1 - 7| --- |
-| ![9](https://i.imgur.com/UesQoRK.png) | Enemy | It can't move and they shoot at you. | 5000 | 1 | --- |
-| ![10](https://i.imgur.com/BR6IvgY.png) | Enemy | This enemy can shoot three lasers and a yellow one. With its pincers can block your shoots. | 0 | 1 | --- |
-| ![11](https://i.imgur.com/rBZFA5K.png) | Enemy | They come from the top of the stage and when they are in the top of the boss they will fly to kill you.  | 1000 | 2 - 3 - 7 | --- |
-| ![12](https://i.imgur.com/GQ5iglS.png) | Enemy | It charge a shoot and then it shoots at you. | 200 | 2 | --- |
-| ![13](https://i.imgur.com/d88FgrE.png) | Enemy | It fly around you to kill you. | 200 | 2 | --- |
+| ![1](https://i.imgur.com/l6j8g1n.png) | Enemy | This enemy always attack in group. They move making circles and attack you directly. | 100 | 1 - 6 | 1 |
+| ![2](https://i.imgur.com/gDuV547.png) | Enemy | This is a neutral enemy because it doesn't want to attack you because only carries the items and power-ups. | 1000 | All the levels. | 1 |
+| ![3](https://i.imgur.com/wJm3kXA.png) | Enemy | This enemy doesnt move, it can be at the bottom of the stage and at the top. It shoot blue balls. | 600 | 1 | 3 |
+| ![4](https://i.imgur.com/2txRNyG.png) | Enemy | This enemy flies across the stage with a little bit more speed than the other monsters. It shakes up and down a little bit. | 400 | 1-3 - 6 | 1 |
+| ![5](https://i.imgur.com/wDqZ7r4.png) | Enemy | This enemy is always in the ground. It can shoot blue balls and it has a medium speed. | 5000 | 1 | 18 |
+| ![6](https://i.imgur.com/lOBWO2V.png) | Enemy |This enemy jumps up and down to hit you. | 400 | 1-3-4 | 1 |
+| ![7](https://i.imgur.com/4gea24e.png) | Enemy | This always appear in group and they can't move. They can be both up and down. And they can shoot at you. Their resistance is more than the usual. | 8000 | 1 | 12 |
+| ![8](https://i.imgur.com/2QllXhI.png) | Enemy | It fly across the stage in a straight line. | 200 | 1 - 7| 1 |
+| ![9](https://i.imgur.com/UesQoRK.png) | Enemy | It can't move and they shoot at you. | 5000 | 1 | 13 |
+| ![10](https://i.imgur.com/BR6IvgY.png) | Enemy | This enemy can shoot three lasers and a yellow one. With its pincers can block your shoots. | 0 | 1 | 18 |
+| ![11](https://i.imgur.com/rBZFA5K.png) | Enemy | They come from the top of the stage and when they are in the top of the boss they will fly to kill you.  | 1000 | 2 - 3 - 7 | 3 |
+| ![12](https://i.imgur.com/GQ5iglS.png) | Enemy | It charge a shoot and then it shoots at you. | 200 | 2 | 1 |
+| ![13](https://i.imgur.com/d88FgrE.png) | Enemy | It fly around you to kill you. | 200 | 2 | 1 |
 | ![14](https://i.imgur.com/s0i0MWG.png) | Enemy | It spawns worms. | 2000 | 3 | --- |
 | ![15](https://i.imgur.com/YASajvI.png) | Enemy |This will prowl moving in a circular path. | 800 | 3 | --- |
 | ![16](https://i.imgur.com/WZb4UHC.png) | Enemy | This enemy will shoot you "tears". | 2000-2500 | 3 | --- |
-| ![extra](https://i.imgur.com/lmsxd2f.png) | Enemy | This enemy will follow you and shoot you from the ground. | 900 | 3-4 - 6 - 7| --- |
+| ![extra](https://i.imgur.com/lmsxd2f.png) | Enemy | This enemy will follow you and shoot you from the ground. | 900 | 3-4 - 6 - 7| 2 |
 | ![17](https://i.imgur.com/hVBrxU2.png) | Enemy | This enemy will prowl around you and it will spawn little enemies.  | 30000 | 3 | --- |
 | ![18](https://i.imgur.com/fIkaozC.png) | Other | This rock will go up and down and if you touch them you will die.  | 0 | 4 | --- |
 | ![19](https://i.imgur.com/JukmZWt.png) | Enemy | This enemy will walk some steps and then it will stop and shoot up or down depends on if they are at the bottom or at the top. | 400 | 4 - 7 | --- |
