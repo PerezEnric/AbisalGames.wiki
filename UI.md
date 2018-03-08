@@ -68,7 +68,7 @@ When the player dies, this title appears in the center of the screen meaning tha
 ![GAME OVER](http://www.vizzed.com/vizzedboard/retro/user_scores/saves5/57422/XMULTIPL--X%20Multiply%20World%20M81_May15%2018_30_45(tt344).png)
 
 ## Spritesheet of all the UI elements
-In the following link you can find the folder with all the FX, in wav format.
+In the following link you can find the folder with the UI Spridesheet.
 
 [Link](https://github.com/PerezEnric/AbisalGames/tree/master/UI)
 
