@@ -58,7 +58,7 @@ The developer of this game, IREM, is known to make its games more difficult than
 | ![28](https://i.imgur.com/LhFSEcs.png) | Enemy | This enemy spawns grey balls that move around. | 5000 | 7 | --- |
 | ![29](https://i.imgur.com/thfy0U4.png) | Enemy | You can't kill this enemy. You will have to dodge it to move on. | 0 | 7 | --- |
 | ![30](https://i.imgur.com/QTBAqmr.png) | Enemy | They are four larvaes that are part of the final boss. They move up and down and when they are at the top they will change de position to the other. Meanwhile they will shoot both sides. | - | 7 | --- |
-| ![31](https://i.imgur.com/zzdwz1V.png) | Boss | The first boss of the game, Hostur. This boss will shoot bubbles that will explode in other small bubbles that will move in all directions | 100000 | 1 | --- |
+| ![31](https://i.imgur.com/zzdwz1V.png) | Boss | The first boss of the game, Hostur. This boss will shoot bubbles that will explode in other small bubbles that will move in all directions | 100000 | 1 | 160 |
 | ![32](https://i.imgur.com/XdK9Onu.png) | Boss | You will have to destroy different parts from the body of this boss to beat it. Its name is Rokusu.  | 253000 | 2 | --- |
 | ![33](https://i.imgur.com/Xrw7jtz.png) | Boss | This boss consists in four heads, each one in a different corner of the stage. You will have to destroy them while they shoot you lasers across the stage. Its name is Zarikasu. | 199400 | 3 | --- |
 | ![34](https://i.imgur.com/1HK4pDc.png) | Boss | This boss will shoot you three big bullets and at the same time it will shoot you with a turret. Sometimes the bullets will increase in number, also it will use its head to attack you. You will destroy it shooting to its body. Its name is Ghoums. | 305000 | 4 | --- |
