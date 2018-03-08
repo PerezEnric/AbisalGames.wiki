@@ -15,4 +15,37 @@ We havent found any information about the concept art from the X-Multiply game, 
 ## Sprites
 
 ## Level Art
+
+
+### Stage 1
+
+The first level is the most similar to the interior of what could be a human body. Its brightness highlights the blue, reddish and brownish colors in the whole level. However, during the level you can see  muscles, veins and human forms on the floors and ceilings of the entire stage. That means that even if it seems that you are inside a human body you can perceive how something has been infected.
+
+
+
+### Stage 2
+
+On the second level the whole background is dark and the only thing you can see is the huge boss that you face. A kind of huge lizard with a human head runs through all the space on the stage. You can feel its great size since you go through it destroying parts of its body. In this level greenish and orange colors predominate.
+
+### Stage 3
+
+
+
+### Stage 4
+
+
+
+### Stage 5
+
+
+
+### Stage 6
+
+
+
+### Stage 7
+
+
+
+
 [Home](https://github.com/PerezEnric/AbisalGames/wiki)
