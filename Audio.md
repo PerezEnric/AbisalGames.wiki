@@ -50,9 +50,11 @@ Body Scratchers (Name Entry)
 ![15](https://i.imgur.com/8jThoyn.png)
 
 Game Over
+
 ![16](https://i.imgur.com/kEKXGMv.png)
 
 Continue
+
 ![17](https://i.imgur.com/7ISBHZ3.png)
 
 In the following link you can find the folder with all the music, in ogg format.
