@@ -8,6 +8,29 @@ The story of X-Multiply talks about a world where citizens are infected by alien
 ### Difficulty
 The developer of this game, IREM, is known to make its games more difficult than the others made by other companies. X-Multiply is not an exception. Every single hit kills you and there are few checkpoints. However, the seventh stage, which is the last, there are no checkpoints so you have to pass the hole level every time you get killed.
 
+####Stage 1
+The  difficulty in the first level of the game is pretty low. You can avoid easily all the shoots or enemies the player has to face. You have a mini-boss half the stage. Their shots are so predictable and within a couple of bursts the player can avoid them without any complication. Then comes the first boss. Its the easiest one of the game because it just shoot one ball which it is fragmented in six little ones. However it is the most resistant. 
+
+####Stage 2
+The difficulty of the game increases in this stage. The player face a giant boss which he/she will have to dismember its body. Its fins, its tail, and its both heads.
+
+
+####Stage 3
+The third stage is a little bit more difficult than the first one. Now there are more enemies in the screen and the number of shoots at the same time increases a bit. This level has also a mini-boss like the first one. Its pretty difficult because it move around you and at the same time it spawns little enemies that will attack you. Then you face the third boss which is more complicated than the other two the player has defeated. The four "turtle" heads will shoot a laser that will bounce around the room. The player will have to dodge them and kill the four heads to defeat this boss. 
+
+####Stage 4
+The difficulty in the fourth stage increases a little bit more. Now the player will have to dodge some elements that he/she cannot kill. Flaming rocks will appear along the level. The path is also more difficult it has more ups and downs and there are some new enemies that he/she will need to kill to go through the stage. The boss on this level it is as difficult as the last boss. The player will have to dodge the shoots and the face of the boss and he/she will have to shoot at the boss's heart to kill it. 
+
+####Stage 5
+The stage five is similar than the stage 4. It have the same traits but they are more sophisticated. There are enemies that cannot be killed and new enemies. The boss is not a big deal in comparison with the last ones. The boss will move from corner to corner and it will shoot you. To defeat it the player will have to shoot it in the neck.
+
+
+####Stage 6
+The difficulty on this level is a lot more complicated than the fifth one. It has new enemies, and they will be everywhere. The path will narrow more and more and it has a part with scroll down. It includes some tentacles that cannot be killed and a boss that will spawn little enemies that will shoot themselves. 
+
+####Stage 7
+The difficulty in the last stage is ridiculous. There are moments where its almost impossible to not hit a shoot or an enemy. If you die in this stage you will have to do it from the beggining, there are no checkpoint. It has a part where the player has to pass at the exact moment between a massive enemy that cannot be killed, the time is so little that its almost impossible to pass. Then you face the last boss, the first phase can be passed very quickly if the player stays at the right position. But then he/she has to face with four "larvaes" that have a lot of endurance. They are very qickly and they do not stop moving. If you defeat them you will have won.
+
 ### Items/Power-ups
 
 |Image|Item/Power up|Description|Points|Hitpoints|
