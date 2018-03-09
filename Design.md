@@ -6,7 +6,7 @@ The story of X-Multiply talks about a world where citizens are infected by alien
 ## Analysis of each level
 
 ### Difficulty
-The developer of this game, IREM, is known to make its games more difficult than the others made by other companies. X-Multiply is not an exception. Every single hit kills you and there are few checkpoints. However, the seventh stage, which is the last, there are no checkpoints so you have to pass the hole level every time you get killed.
+The developer of this game, IREM, is known to make its games more difficult than the others made by other companies. X-Multiply is not an exception. Every single hit kills you and there are few checkpoints.
 
 **Stage 1**
 
@@ -83,7 +83,7 @@ The difficulty in the last stage is ridiculous. There are moments where its almo
 | ![24](https://i.imgur.com/BPeaTmj.png) | Enemy | This enemy will spawn balls that will explode with a little enemy inside that will fly in a straight line. | 100 (each ball you explode) | 6 | 8 |
 | ![pls](https://i.imgur.com/6mquBCw.png) | Enemy | This enemy will pop up from the bubble and it will attack you flying towards you. | 100 | 6 | 1 |
 | ![25](https://i.imgur.com/XZwEpOi.png) | Enemy | This enemy will pop up and then hide. It will shoot four bursts of balls. | 800 | 6 | 3 |
-| ![new](https://i.imgur.com/2glcZgf.png) | Other | This enemy does not attack the player but it will close the path and the player will have to kill it to continue the stage. | --- | 6 | 22 |
+| ![new](https://i.imgur.com/2glcZgf.png) | Other | This enemy does not attack the player but it will close the path and the player will have to kill it to continue the stage. | 5000 | 6 | 22 |
 | ![26](https://i.imgur.com/B5XdWUi.png) | Enemy | You can't kill this enemy. It will move its tentacle up and down. | 0 | 6 | - |
 | ![27](https://i.imgur.com/CWMkbl6.png) | Enemy | This enemy will pop up when you are fighting the boss. It moves around. | 2000 | 6 | 1 |
 | ![28](https://i.imgur.com/LhFSEcs.png) | Enemy | This enemy spawns grey balls that move around. | 5000 | 7 | 15 |
