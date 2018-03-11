@@ -25,14 +25,13 @@ Also its great difficulty is one of the strong points of the game. There are mom
 
 ## Technical profile
 
-The hardware used for this game was 
+The hardware used was the Irem M-72 System hardware:
 
 * CPU : V30 @ 8 MHz, Z80 3.579545 MHz.
 * Sound: speakers, IREM M72 Audio Custom, YM2151 3.579545 MHz, 8-bit R-2R DAC
-* Video: 384 pixels x 256 pixels
 * Original resolution: 384 x 256 pixels
 
-Fps: 
+Later, in 1998, Xing launched Xing launched X-Multiply and Image Fight together for the first PlayStation platform and Sega Saturn.
 
 ## History of the game
 
@@ -41,16 +40,21 @@ The creator of this game was the Japanese developer and publisher company named 
 
 In order to talk about the games the company made, they have one aspect that is different form other games made by other companies, they are extremely difficult.
 
-Although, Irem was a strong supporter of Sony's PlayStation Home.
+Some famous games produced by IREM are: 
+* Kung-Fu Master (1984)
 
-Some famous games produced by IREM are: Kung-Fu Master (1984), R-Type (1987)
+![Kung Fu Master](https://r.mprd.se/fup/up/14120-Kung-Fu_Master-1481847025.jpg)
+
+* Image Fight (1988)
+
+![Image Fight](http://www.videogameden.com/hucard/hucover/imf.jpg)
+
+* Dragon Breed (1989)
+
+![Dragon Breed](https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Dragon_Breed_leaflet.png/220px-Dragon_Breed_leaflet.png)
 
 ### Date of release
 
 X-Multiply was released in September 1989 in Japan.  
-
-### Hardware
-
-The game was launched for the first PlayStation platform and Sega Saturn.
 
 [Home](https://github.com/PerezEnric/AbisalGames/wiki)
