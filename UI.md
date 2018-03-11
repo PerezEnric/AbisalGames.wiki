@@ -73,4 +73,9 @@ In the following link you can find the folder with the UI Spridesheet.
 [Link](https://github.com/PerezEnric/AbisalGames/tree/master/UI)
 
 
-[Home](https://github.com/PerezEnric/AbisalGames/wiki)
+* [Home](https://github.com/PerezEnric/AbisalGames/wiki)
+* [General Analysis](https://github.com/PerezEnric/AbisalGames/wiki/General-Analysis)
+* [Design](https://github.com/PerezEnric/AbisalGames/wiki/Design)
+* [User Interface](https://github.com/PerezEnric/AbisalGames/wiki/UI)
+* [Audio](https://github.com/PerezEnric/AbisalGames/wiki/Audio)
+* [Art](https://github.com/PerezEnric/AbisalGames/wiki/Art)
