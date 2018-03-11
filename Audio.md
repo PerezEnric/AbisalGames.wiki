@@ -65,144 +65,143 @@ In the following link you can find the folder with all the music, in ogg format.
 
 sound0.wav (This sound is played when the player obtains a credit.)
 
-sound1.wav ()
+sound1.wav (This sound is played when the player loses a life.)
 
-sound2.wav ()
+sound2.wav (Unknown.)
 
-sound3.wav ()
+sound3.wav (Unknown.)
 
-sound4.wav ()
+sound4.wav (This sound is played when a type-B, Red, Blue or Yellow Power-Up is picked up.)
 
-sound5.wav ()
+sound5.wav (This sound is played when 1UP is picked up.)
 
-sound6.wav ()
+sound6.wav (This sound is played when a type-S Power-Up is picked up.)
 
-sound7.wav ()
+sound7.wav (This sound is played when a inverse S Power-Up is picked up.)
 
-sound8.wav ()
+sound8.wav (Unknown.)
 
-sound9.wav ()
+sound9.wav (This sound is played by the machine that introduces the spaceship into the Stage 1.)
 
-sound10.wav ()
+sound10.wav (This sound is played when a Power-Up is dropped.)
 
-sound11.wav ()
+sound11.wav (This sound is played when the attack from Stage 1 Boss detonates.)
 
-sound12.wav ()
+sound12.wav (This sound is played when Stage 1 Boss throws an attack.)
 
-sound13.wav ()
+sound13.wav (Stage 7 boss egg getting in position.)
 
-sound14.wav ()
+sound14.wav (Stage 7 boss egg opening.)
 
-sound15.wav ()
+sound15.wav (This sound is played by Stage 3 Boss attacks.)
 
-sound16.wav ()
+sound16.wav (Unknown monster attack.)
 
-sound17.wav ()
+sound17.wav (Stage 2 electric beam sound.)
 
-sound18.wav ()
+sound18.wav (Stage 4 boss attack.)
 
-sound19.wav ()
+sound19.wav (Stage 4 boss starts attacking.)
 
-sound20.wav ()
+sound20.wav (Stage 4 detach head.)
 
-sound21.wav ()
+sound21.wav (Stage 5 boss attack.)
 
-sound22.wav ()
+sound22.wav (Stage 5 boss attack.)
 
-sound23.wav ()
+sound23.wav (Stage 7 boss arm movement.)
 
-sound24.wav ()
+sound24.wav (Stage 7 boss projectile attack.)
 
-sound25.wav ()
+sound25.wav (Unknown.)
 
-sound26.wav ()
+sound26.wav (Unknown.)
 
-sound27.wav ()
+sound27.wav (Unknown.)
 
-sound28.wav ()
+sound28.wav (Unknown.)
 
-sound29.wav ()
+sound29.wav (Stage 7 laser beast movement sound.)
 
-sound30.wav ()
+sound30.wav (Stage 7 laser beast spawn.)
 
-sound31.wav ()
+sound31.wav (Unknown.)
 
-sound32.wav ()
+sound32.wav (This sound is played by Stage 2 Boss attacks.)
 
-sound33.wav ()
+sound33.wav (Stage 3 cyclops attack.)
 
-sound34.wav ()
+sound34.wav (Stage 5 crystal falling.)
 
-sound35.wav ()
+sound35.wav (Stage 5 crystal sound.)
 
-sound36.wav ()
+sound36.wav (Unknown.)
 
-sound37.wav ()
+sound37.wav (Stage 4 wall-grab worm.)
 
-sound38.wav ()
+sound38.wav (Unknown.)
 
-sound39.wav ()
+sound39.wav (Explosion sound 1.)
 
-sound40.wav ()
+sound40.wav (Explosion sound 2.)
 
-sound41.wav ()
+sound41.wav (Explosion sound 3.)
 
-sound42.wav ()
+sound42.wav (Explosion sound 4.)
 
-sound43.wav ()
+sound43.wav (Explosion sound 5.)
 
-sound44.wav ()
+sound44.wav (First boss red balls destroy sound.)
 
-sound45.wav
+sound45.wav (Unknown.)
 
-sound46.wav
+sound46.wav (Enemy death sound 1.)
 
-sound47.wav
+sound47.wav (Enemy death sound 2.)
 
-sound48.wav
+sound48.wav (Enemy death sound 3.)
 
-sound49.wav
+sound49.wav (Enemy death sound 4.)
 
-sound50.wav
+sound50.wav (Enemy death sound 5.)
 
-sound51.wav
+sound51.wav (Hit sound 1.)
 
-sound52.wav
+sound52.wav (Hit sound 2.)
 
-sound53.wav
+sound53.wav (Hit sound 3.)
 
-sound54.wav
+sound54.wav (Hit sound 4.)
 
-sound55.wav
+sound55.wav (Sound from stage 2 fin movement.)
 
-sound56.wav
+sound56.wav (Stage 5 spores attack.)
 
-sound57.wav
+sound57.wav (Unknown.)
 
-sound58.wav
+sound58.wav (Unknown.)
 
-sound59.wav
+sound59.wav (Ship default attack.)
 
-sound60.wav
+sound60.wav (Enemy yellow attack and stage 7 last phase enemies attack.)
 
-sound61.wav
+sound61.wav (Ship bomb attack.)
 
+sound62.wav (Unknown player attack.)
 
-sound62.wav
+sound63.wav (Ship upgraded laser attack.)
 
-sound63.wav
+sound64.wav (Ship laser attack sound and letter input sound.)
 
-sound64.wav
+sound65.wav (Ship blue laser circle attack.)
 
-sound65.wav
+sound66.wav (Ship triple shot.)
 
-sound66.wav
+sound67.wav (Ship triple missile attack.)
 
-sound67.wav
+sound68.wav (Unknown.)
 
-sound68.wav
-
-sound69.wav
+sound69.wav (Unknown.)
 
 
 
