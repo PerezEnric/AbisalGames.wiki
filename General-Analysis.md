@@ -57,4 +57,9 @@ Some famous games produced by IREM are:
 
 X-Multiply was released in September 1989 in Japan.  
 
-[Home](https://github.com/PerezEnric/AbisalGames/wiki)
+* [Home](https://github.com/PerezEnric/AbisalGames/wiki)
+* [General Analysis](https://github.com/PerezEnric/AbisalGames/wiki/General-Analysis)
+* [Design](https://github.com/PerezEnric/AbisalGames/wiki/Design)
+* [User Interface](https://github.com/PerezEnric/AbisalGames/wiki/UI)
+* [Audio](https://github.com/PerezEnric/AbisalGames/wiki/Audio)
+* [Art](https://github.com/PerezEnric/AbisalGames/wiki/Art)
