@@ -16,7 +16,7 @@ We havent found any information about the concept art from the X-Multiply game, 
 
 In the following link you can find the folder with all the sprites, in png format.
 
-[Link](https://github.com/PerezEnric/AbisalGames/tree/master/Assets)
+[Link](https://github.com/PerezEnric/AbisalGames/tree/master/Wiki/Assets)
 
 ## Level Art
 
