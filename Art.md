@@ -55,4 +55,9 @@ In the last stage the player will encounter three clearly differentiated phases.
 
 
 
-[Home](https://github.com/PerezEnric/AbisalGames/wiki)
+* [Home](https://github.com/PerezEnric/AbisalGames/wiki)
+* [General Analysis](https://github.com/PerezEnric/AbisalGames/wiki/General-Analysis)
+* [Design](https://github.com/PerezEnric/AbisalGames/wiki/Design)
+* [User Interface](https://github.com/PerezEnric/AbisalGames/wiki/UI)
+* [Audio](https://github.com/PerezEnric/AbisalGames/wiki/Audio)
+* [Art](https://github.com/PerezEnric/AbisalGames/wiki/Art)
