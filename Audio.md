@@ -63,95 +63,95 @@ In the following link you can find the folder with all the music, in ogg format.
 
 ## FX
 
-sound0.wav
+sound0.wav (This sound is played when the player obtains a credit.)
 
-sound1.wav
+sound1.wav ()
 
-sound2.wav
+sound2.wav ()
 
-sound3.wav
+sound3.wav ()
 
-sound4.wav
+sound4.wav ()
 
-sound5.wav
+sound5.wav ()
 
-sound6.wav
+sound6.wav ()
 
-sound7.wav
+sound7.wav ()
 
-sound8.wav
+sound8.wav ()
 
-sound9.wav
+sound9.wav ()
 
-sound10.wav
+sound10.wav ()
 
-sound11.wav
+sound11.wav ()
 
-sound12.wav
+sound12.wav ()
 
-sound13.wav
+sound13.wav ()
 
-sound14.wav
+sound14.wav ()
 
-sound15.wav
+sound15.wav ()
 
-sound16.wav
+sound16.wav ()
 
-sound17.wav
+sound17.wav ()
 
-sound18.wav
+sound18.wav ()
 
-sound19.wav
+sound19.wav ()
 
-sound20.wav
+sound20.wav ()
 
-sound21.wav
+sound21.wav ()
 
-sound22.wav
+sound22.wav ()
 
-sound23.wav
+sound23.wav ()
 
-sound24.wav
+sound24.wav ()
 
-sound25.wav
+sound25.wav ()
 
-sound26.wav
+sound26.wav ()
 
-sound27.wav
+sound27.wav ()
 
-sound28.wav
+sound28.wav ()
 
-sound29.wav
+sound29.wav ()
 
-sound30.wav
+sound30.wav ()
 
-sound31.wav
+sound31.wav ()
 
-sound32.wav
+sound32.wav ()
 
-sound33.wav
+sound33.wav ()
 
-sound34.wav
+sound34.wav ()
 
-sound35.wav
+sound35.wav ()
 
-sound36.wav
+sound36.wav ()
 
-sound37.wav
+sound37.wav ()
 
-sound38.wav
+sound38.wav ()
 
-sound39.wav
+sound39.wav ()
 
-sound40.wav
+sound40.wav ()
 
-sound41.wav
+sound41.wav ()
 
-sound42.wav
+sound42.wav ()
 
-sound43.wav
+sound43.wav ()
 
-sound44.wav
+sound44.wav ()
 
 sound45.wav
 
