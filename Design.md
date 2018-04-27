@@ -114,10 +114,16 @@ In the arcade version, the controls are simple. You have a button, with which yo
 
 
 In the pc version with the emulator the controls are different.
-The number 1 is your Start Button.
+The spacebar is your Start Button.
 You use the number 5 to insert credits to play the game.
 With the spacebar you shoot with your ship.
-And with the arrows you move the spaceship.
+And with WASD you move the spaceship.
+
+The controls with a controller are:
+With the joystick you can move the spaceship.
+The A button shoot.
+With the start button you change the scene.
+And with the Y button you insert credits.
 
 
 
